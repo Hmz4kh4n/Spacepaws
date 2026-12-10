@@ -1,7 +1,7 @@
 (()=>{'use strict';
 const W=480,H=270,RS=3,WW=1600;
 const cv=document.getElementById('c'),g=cv.getContext('2d');g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';
-const FONT="'Lilita One','Baloo 2',system-ui,sans-serif";
+const FONT="'Permanent Marker','Marker Felt','Comic Sans MS',system-ui,sans-serif";
 const R=Math.random,rnd=(a,b)=>a+R()*(b-a),ri=(a,b)=>Math.floor(rnd(a,b+.999)),clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),sgn=v=>v<0?-1:1;
 const PI=Math.PI,TAU=PI*2,lerp=(a,b,k)=>a+(b-a)*k,$=id=>document.getElementById(id);
 try{document.fonts&&document.fonts.load("20px 'Lilita One'")}catch(e){}

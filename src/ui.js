@@ -4,8 +4,7 @@ const SAVEKEY='spacepaws_v2';
 function show(id){document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id===id));if(id!==null&&id!=='pause')document.body.classList.remove('fighting')}
 function saveProg(){try{localStorage.setItem(SAVEKEY,JSON.stringify(G.cfg))}catch(e){}}
 function loadProg(){try{const s=JSON.parse(localStorage.getItem(SAVEKEY)||'null');if(s){const c=G.cfg;if(s.name)c.name=String(s.name).slice(0,10);if(AN[s.animal])c.animal=s.animal;c.level=clamp(+s.level||1,1,5);c.fight=clamp(+s.fight||1,1,FIGHTS+1);if(Array.isArray(s.cleared))c.cleared=s.cleared.filter(n=>n>=1&&n<=5);if(Array.isArray(s.unlocked))c.unlocked=Array.from(new Set(['mouse','dog','hen'].concat(s.unlocked.filter(k=>AN[k]))))}}catch(e){}}
-function stickerTo(ctx,F){drawActor(F.sc,F);const ox=F.octx;ox.setTransform(1,0,0,1,0,0);ox.clearRect(0,0,192,192);ox.globalCompositeOperation='source-over';for(let i=0;i<8;i++){const a=i*TAU/8;ox.drawImage(F.cvs,Math.cos(a)*5,Math.sin(a)*5)}ox.globalCompositeOperation='source-in';ox.fillStyle='#fff';ox.fillRect(0,0,192,192);
- ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,192,192);ctx.drawImage(F.ocv,0,0);ctx.drawImage(F.cvs,0,0)}
+function stickerTo(ctx,F){drawActor(F.sc,F);ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,192,192);ctx.drawImage(F.cvs,0,0)}
 const PVS=[];function addPV(canvas,F){PVS.push({cv:canvas,ctx:canvas.getContext('2d'),F})}
 function pvLoop(){requestAnimationFrame(pvLoop);
  for(const p of PVS){if(!p.cv.offsetParent)continue;const F=p.F;F.anim++;if(F.hurtT>0){F.hurtT--;F.t++;if(!F.hurtT){F.st='idle';F.t=0}}stepFx(F);stickerTo(p.ctx,F)}
@@ -15,7 +14,7 @@ function drawClue(cv,i,on){const x=cv.getContext('2d'),s=cv.width;x.setTransform
  const path=()=>{x.beginPath();x.moveTo(10,12);x.lineTo(24,12);x.arc(28,9,4,PI,0,false);x.lineTo(46,12);x.lineTo(46,24);x.arc(50,28,4,-PI/2,PI/2,false);x.lineTo(46,46);x.lineTo(32,46);x.arc(28,50,4,0,PI,false);x.lineTo(10,46);x.lineTo(10,34);x.arc(6,30,4,PI/2,-PI/2,false);x.lineTo(10,12);x.closePath()};
  x.lineJoin='round';
  if(on){path();x.fillStyle=CLUECOL[i%10];x.fill();x.lineWidth=2.4;x.strokeStyle=OUT;x.stroke();x.fillStyle='rgba(255,255,255,.4)';x.fillRect(13,15,14,4);x.fillStyle=OUT;x.font='22px '+FONT;x.textAlign='center';x.fillText(String(i+1),28,38)}
- else{path();x.fillStyle='rgba(255,244,220,.07)';x.fill();x.setLineDash([3,3]);x.lineWidth=1.6;x.strokeStyle='rgba(255,244,220,.4)';x.stroke();x.setLineDash([]);x.fillStyle='rgba(255,244,220,.45)';x.font='20px '+FONT;x.textAlign='center';x.fillText(i<5?'?':'CH2',28,37)}}
+ else{path();x.fillStyle='rgba(20,19,31,.07)';x.fill();x.setLineDash([3,3]);x.lineWidth=1.6;x.strokeStyle='rgba(20,19,31,.35)';x.stroke();x.setLineDash([]);x.fillStyle='rgba(20,19,31,.4)';x.font='20px '+FONT;x.textAlign='center';x.fillText(i<5?'?':'CH2',28,37)}}
 function buildClues(){const w=$('clues');w.innerHTML='';for(let i=0;i<10;i++){const c=document.createElement('canvas');c.width=c.height=64;w.appendChild(c);drawClue(c,i,G.cfg.cleared.includes(i+1))}$('clueN').textContent=G.cfg.cleared.length+' / 10'}
 function startLabel(){const c=G.cfg,none=!c.cleared.length&&c.level===1&&c.fight===1;$('bStart').textContent=none?'Start story':'Continue: Level '+c.level+(c.fight>FIGHTS?' BOSS':' fight '+c.fight)}
 let pick='mouse';const PV=mkA(AN.mouse,'h');addPV($('pvCv'),PV);

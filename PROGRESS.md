@@ -1,3 +1,6 @@
+## V2.1 (10 Dec 2026): stickman restyle
+Hamza found the cut-paper look childish. Whole game redrawn as stickmen: ink-line fighters with animal heads, sketchbook backgrounds, ink-and-paper UI. Anti-world keeps a neon glow. Gameplay unchanged from V2.0.
+
 ## V2.0 (10 Dec 2026): fresh start from the story
 Hamza asked to strip everything and rebuild around his story. New look: cut-paper world for the normal side, glowing neon for the Anti-world. Characters get a white sticker outline, Anti things glow.
 - Playable now: Mouse (nerfed), Dog, Hen. Fox unlocks after the Level 1 boss.

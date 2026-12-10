@@ -10,7 +10,7 @@ function debris(x,y,n,cols,sp){for(let i=0;i<n;i++){const a=-R()*PI,s=rnd(1,sp||
 function smoke(x,y,n){for(let i=0;i<n;i++)part(x+rnd(-5,5),y+rnd(-5,5),rnd(-.6,.6),rnd(-1,-.2),ri(30,52),['#6b6478','#8a8398','#4f4a5e'][ri(0,2)],'smoke',-.01,rnd(3,6))}
 function ring(x,y,r,col,life){G.rings.push({x,y,r,col:col||'#fff',t:0,life:life||14})}
 function pop(x,y,s,col,sz){G.texts.push({x,y,s,col:col||'#fff',sz:sz||8,t:0,life:44})}
-function txt(s,x,y,col,al,sz,ink){sz=sz||8;g.font=(sz*1.45)+'px '+FONT;g.textAlign=al||'left';g.textBaseline='top';g.lineJoin='round';if(!ink){g.lineWidth=Math.max(2.2,sz*.34);g.strokeStyle='#2a1f45';g.strokeText(s,x,y)}g.fillStyle=col||'#fff';g.fillText(s,x,y)}
+function txt(s,x,y,col,al,sz,ink){sz=sz||8;g.font=(sz*1.45)+'px '+FONT;g.textAlign=al||'left';g.textBaseline='top';g.lineJoin='round';if(!ink){g.lineWidth=Math.max(2.2,sz*.34);g.strokeStyle='#14131f';g.strokeText(s,x,y)}g.fillStyle=col||'#fff';g.fillText(s,x,y)}
 /* ================= ACTORS ================= */
 function mvOf(A,k){const b=BM[k],o=A.sp.mv&&A.sp.mv[k];return o?Object.assign({},b,o):b}
 const ATK={punch:1,kick:1,head:1};

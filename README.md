@@ -1,8 +1,8 @@
 # Space Paws
 
-Current version: **V2.0** (fresh rebuild from Hamza's story)
+Current version: **V2.1** (stickman look)
 
-Goofy animals vs the neon Anti-world. Cut-paper look, weapon drops, special abilities, five levels and a boss that is the Anti version of your own animal.
+Goofy animals vs the neon Anti-world. Stickman look, weapon drops, special abilities, five levels and a boss that is the Anti version of your own animal.
 
 Play: open `index.html` in a browser.
 

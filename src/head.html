@@ -3,55 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Space Paws V2.0</title>
-<meta name="claude:search" content="Space Paws is a cut-paper side-scrolling brawler. Goofy animals fight the neon Anti-world: goo Anti-men, magma Anti-girls and rolling Anti-rocks, with weapon drops, special abilities, five levels and a boss that is the Anti version of your own animal.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+<title>Space Paws V2.1</title>
+<meta name="claude:search" content="Space Paws is a stickman side-scrolling brawler. Goofy animals fight the neon Anti-world: goo Anti-men, magma Anti-girls and rolling Anti-rocks, with weapon drops, special abilities, five levels and a boss that is the Anti version of your own animal.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
-/* Design plan: cut-paper collage. Cream paper cards with ink outlines and hard offset shadows on a deep violet night; yellow primary action; neon lime and violet only for the Anti-world. One chunky rounded display face. */
-:root{--ink:#2a1f45;--paper:#fff4dc;--y:#ffd23f;--p:#ff5a9a;--c:#38d6e8;--v:#6a3cff;--dim:#b9a8e0;--bg:#1a1040}
+/* Design plan: stickman sketchbook. Off-white paper, one ink colour, thick marker lines, hard ink shadows. Single accent red for the main action; neon lime is reserved for the Anti-world. Marker display face. */
+:root{--ink:#14131f;--paper:#f6f4ee;--red:#e5383b;--lime:#c6ff3d;--dim:#6b6880;--bg:#e9e6dc}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
-html,body{margin:0;height:100%;background:var(--bg);color:var(--paper);font-family:'Lilita One','Baloo 2',system-ui,sans-serif;letter-spacing:.02em;overflow:hidden;touch-action:none}
-body{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 20% 15%,#3a2380 0,transparent 45%),radial-gradient(circle at 85% 80%,#5a2a8a 0,transparent 40%),var(--bg)}
-#c{width:min(100vw,177.78vh);width:min(100vw,177.78dvh);aspect-ratio:16/9;display:block;background:#241660}
-.scr{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:14px;overflow:auto;background:rgba(26,16,64,.9);z-index:5}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:'Permanent Marker','Marker Felt','Comic Sans MS',system-ui,sans-serif;overflow:hidden;touch-action:none}
+body{display:flex;align-items:center;justify-content:center;background:#14131f}
+#c{width:min(100vw,177.78vh);width:min(100vw,177.78dvh);aspect-ratio:16/9;display:block;background:#e6ecff}
+.scr{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:14px;overflow:auto;background:rgba(246,244,238,.94);z-index:5}
 .scr.on{display:flex}
-#title{background:transparent}
-h1{margin:0;font-weight:400;font-size:clamp(44px,13vw,86px);line-height:.95;text-align:center;color:var(--y);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--p),5px 5px 0 var(--ink);transform:rotate(-2deg)}
-h2{margin:0;font-weight:400;font-size:clamp(20px,5vw,30px);text-align:center;color:var(--y)}
-p{margin:0;font-size:15px;line-height:1.35;text-align:center;color:var(--paper)}
-.tag{display:inline-block;background:var(--c);color:var(--ink);padding:3px 14px;border-radius:999px;font-size:17px;box-shadow:0 3px 0 var(--ink);transform:rotate(1.5deg)}
-.btn{font:inherit;font-size:21px;color:var(--ink);background:var(--y);border:3px solid var(--ink);border-radius:16px;padding:10px 24px;min-width:220px;cursor:pointer;box-shadow:0 6px 0 var(--ink);transition:transform .06s}
-.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
-.btn.c{background:var(--c)}.btn.p{background:var(--p);color:#fff}.btn.s{font-size:15px;padding:6px 14px;min-width:0;box-shadow:0 4px 0 var(--ink)}
-.btn:disabled{opacity:.45;cursor:not-allowed}
-.zoo{display:flex;gap:6px}.zoo canvas{width:78px;height:78px}
+#title{background:rgba(246,244,238,.86)}
+h1{margin:0;font-weight:400;font-size:clamp(46px,13vw,88px);line-height:.95;text-align:center;color:var(--ink);transform:rotate(-2deg);letter-spacing:.02em}
+h1 u{text-decoration:none;color:var(--red)}
+h2{margin:0;font-weight:400;font-size:clamp(20px,5vw,30px);text-align:center;color:var(--ink)}
+p{margin:0;font-size:15px;line-height:1.35;text-align:center;color:var(--ink)}
+.tag{display:inline-block;background:var(--ink);color:var(--paper);padding:3px 14px;font-size:16px;transform:rotate(1.5deg)}
+.btn{font:inherit;font-size:21px;color:var(--paper);background:var(--red);border:3px solid var(--ink);border-radius:6px;padding:10px 24px;min-width:220px;cursor:pointer;box-shadow:4px 5px 0 var(--ink);transition:transform .06s}
+.btn:active{transform:translate(3px,4px);box-shadow:1px 1px 0 var(--ink)}
+.btn.c{background:var(--paper);color:var(--ink)}.btn.p{background:var(--paper);color:var(--ink)}.btn.s{font-size:15px;padding:6px 14px;min-width:0;box-shadow:3px 3px 0 var(--ink)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.zoo{display:flex;gap:4px}.zoo canvas{width:78px;height:78px}
 .clues{display:flex;gap:2px;flex-wrap:wrap;justify-content:center;max-width:380px}.clues canvas{width:36px;height:36px}
 .cl{font-size:15px;color:var(--dim);display:flex;gap:8px;align-items:center}
-.hint{font-size:14px;line-height:1.6;color:var(--dim);text-align:center}.hint b{color:var(--paper);font-weight:400}
+.hint{font-family:system-ui,sans-serif;font-size:13px;line-height:1.6;color:var(--dim);text-align:center}.hint b{color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:min(92vw,400px)}
-.card{font:inherit;background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:4px 0 6px;text-align:center;font-size:15px;cursor:pointer;box-shadow:0 4px 0 var(--ink)}
+.card{font:inherit;background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:6px;padding:4px 0 6px;text-align:center;font-size:14px;cursor:pointer;box-shadow:3px 4px 0 var(--ink)}
 .card canvas{width:100%;max-width:70px;aspect-ratio:1;display:block;margin:0 auto}
-.card.sel{background:var(--y);transform:translateY(-3px)}.card.lock{background:#6a5a98;color:#c9bdf0;cursor:default}.card.lock canvas{opacity:.9}
-.card .q{font-size:44px;line-height:70px;color:#3a2a6a}
-.prev{display:flex;gap:14px;align-items:center;background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:18px;padding:10px 14px;width:min(92vw,400px);box-shadow:0 5px 0 var(--ink)}
+.card.sel{background:#fff3a0;transform:translateY(-3px)}.card.lock{background:#d9d6cc;color:var(--dim);cursor:default;box-shadow:none}.card.lock canvas{opacity:.55}
+.card .q{font-size:44px;line-height:70px;color:var(--dim)}
+.prev{display:flex;gap:14px;align-items:center;background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:6px;padding:10px 14px;width:min(92vw,400px);box-shadow:4px 5px 0 var(--ink)}
 .prev canvas{width:110px;height:110px;flex:none;cursor:pointer}.prev>div{flex:1;min-width:0}
-.prev h2{text-align:left;color:var(--ink);font-size:22px}
-.st{display:flex;align-items:center;gap:6px;font-size:12px;color:#6a5a98}.st span{width:34px}.st i{display:block;height:8px;border-radius:4px;background:var(--v)}
-.quip{font-size:13px;line-height:1.3;color:#6a5a98;margin-top:4px;text-align:left}
-.ab{font-size:13px;line-height:1.25;color:var(--ink);margin-top:5px;text-align:left;background:#ffe9a8;border-radius:8px;padding:4px 8px}
+.prev h2{text-align:left;font-size:22px}
+.st{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dim)}.st span{width:34px}.st i{display:block;height:7px;background:var(--ink)}
+.quip{font-family:system-ui,sans-serif;font-size:12px;line-height:1.3;color:var(--dim);margin-top:4px;text-align:left}
+.ab{font-family:system-ui,sans-serif;font-size:12px;line-height:1.25;color:var(--ink);margin-top:5px;text-align:left;background:#fff3a0;border:2px solid var(--ink);padding:3px 7px}
 .nm{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--dim);align-items:center}
-.nm input{font:inherit;font-size:20px;color:var(--ink);background:var(--paper);border:3px solid var(--ink);border-radius:12px;padding:6px 12px;width:200px;text-align:center;text-transform:uppercase}
+.nm input{font:inherit;font-size:20px;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:6px;padding:6px 12px;width:200px;text-align:center;text-transform:uppercase}
 #endCv{width:150px;height:150px}
-.clueBox{display:none;align-items:center;gap:12px;background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:8px 16px;box-shadow:0 5px 0 var(--ink);font-size:18px}
+.clueBox{display:none;align-items:center;gap:12px;background:var(--paper);color:var(--ink);border:3px solid var(--ink);padding:8px 16px;box-shadow:4px 5px 0 var(--ink);font-size:18px}
 .clueBox canvas{width:84px;height:84px}
-#sbtn,#pbtn{position:fixed;top:8px;z-index:20;font:inherit;font-size:13px;color:var(--paper);background:rgba(26,16,64,.8);border:2px solid var(--ink);border-radius:10px;padding:6px 10px;cursor:pointer}
+#sbtn,#pbtn{position:fixed;top:8px;z-index:20;font:inherit;font-size:12px;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:5px;padding:5px 9px;cursor:pointer;box-shadow:2px 2px 0 var(--ink)}
 #sbtn{right:8px}#pbtn{right:100px;display:none}
 body.fighting #pbtn{display:block}
 #touch{display:none;position:fixed;left:0;right:0;bottom:0;padding:0 10px 14px;pointer-events:none;z-index:10;justify-content:space-between;align-items:flex-end}
 body.fighting.touch #touch{display:flex}
 #touch .cl2{display:flex;gap:8px;align-items:flex-end}.rt{display:grid;grid-template-columns:repeat(3,62px);gap:6px}
-#touch button{pointer-events:auto;font:inherit;font-size:14px;color:#fff;background:rgba(42,31,69,.78);border:3px solid rgba(255,244,220,.7);border-radius:50%;width:62px;height:62px;touch-action:none}
-#touch button.on{background:rgba(255,210,63,.65)}#tA{background:rgba(255,90,154,.8)}
+#touch button{pointer-events:auto;font:inherit;font-size:13px;color:var(--ink);background:rgba(246,244,238,.8);border:3px solid var(--ink);border-radius:50%;width:62px;height:62px;touch-action:none}
+#touch button.on{background:rgba(255,243,160,.95)}#tA{background:rgba(229,56,59,.85);color:#fff}
 </style>
 </head>
 <body>
@@ -59,7 +60,7 @@ body.fighting.touch #touch{display:flex}
 <button id="sbtn" type="button">SOUND ON</button><button id="pbtn" type="button">PAUSE</button>
 <div id="title" class="scr on">
  <div class="zoo" id="zoo"></div>
- <h1>SPACE<br>PAWS</h1>
+ <h1>SPACE<br><u>PAWS</u></h1>
  <span class="tag">Chapter 1: The Discovery</span>
  <p>Two worlds collided. The Anti-world is invading.</p>
  <button class="btn" id="bStart" type="button">Start story</button>

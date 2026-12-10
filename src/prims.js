@@ -1,5 +1,5 @@
 /* ---------- smooth cartoon drawing ---------- */
-const OUT='#2a1f45',OL=2;
+const OUT='#14131f',OL=2;
 function pth(c,fill,fn,lw){c.beginPath();fn();c.lineJoin='round';c.lineCap='round';const w=lw==null?OL:lw;if(w>0){c.lineWidth=w;c.strokeStyle=OUT;c.stroke()}c.fillStyle=fill;c.fill()}
 function rrp(c,x,y,w,h,r){r=Math.min(r,w/2,h/2);c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function rr(c,fill,x,y,w,h,r,lw){pth(c,fill,()=>rrp(c,x,y,w,h,r),lw)}
