@@ -23,6 +23,13 @@
 - GitHub Pages (live link) paused by Hamza, to do later.
 - Plan: build in small slices, one version at a time.
 
+## V1.2 (10 Dec 2026)
+Visual redesign only, game logic unchanged.
+- Smooth cartoon characters: outlined curved shapes, no visible pixels, ears and tails still bounce
+- Canvas is now 3x sharper (1440x810), pixel scaling removed
+- Smooth backgrounds, platforms, particles, health bars and text (new rounded font)
+- Next: weapon drops, per-animal moves, abilities, Anti-girls, Anti-rocks, boss
+
 ## V1.1 (10 Dec 2026)
 - New side-view scrolling map (Hangar Deck, 1400 px wide) with platforms and pits
 - Jump, drop-through, grab, throw, slam. Falling in a pit kills Anti-men and costs the mouse 25% XP
