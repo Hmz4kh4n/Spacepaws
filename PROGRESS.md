@@ -23,6 +23,14 @@
 - GitHub Pages (live link) paused by Hamza, to do later.
 - Plan: build in small slices, one version at a time.
 
+## V1.3 "Chaos pass" (10 Dec 2026)
+- Chunkier characters: bigger heads, thicker outlines
+- Weapon drops (every ~7 s, walk over to grab, punch to use, 15 s timer): rock (thrown), pan (big CLANG hit), feather (tickle, enemy laughs and is helpless), slime ball (enemy stuck), bazooka (3 rockets, big explosion)
+- Explosions, debris, smoke, shock rings, stronger screen shake on heavy hits
+- Portrait HUD with weapon slot, brighter busy hangar level with windows, crates and a rocket
+- Style reference: bright Flash-cartoon chaos (look and mood only, nothing copied)
+- Next: per-animal moves, special abilities, Anti-girls/rocks, boss, more locations
+
 ## V1.2 (10 Dec 2026)
 Visual redesign only, game logic unchanged.
 - Smooth cartoon characters: outlined curved shapes, no visible pixels, ears and tails still bounce
