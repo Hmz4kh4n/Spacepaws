@@ -16,4 +16,4 @@
 
 ## Rules for new builds
 - Bump the version number in the title, badge, file name and docs
-- Copy each release into `versions/` and tag it
+- Copy each release into `versions/` and commit it

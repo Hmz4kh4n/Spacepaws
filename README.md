@@ -27,4 +27,4 @@ Spaceship, Lava Planet, Exoplanet (low gravity), Retro Planet, Modern Planet.
 
 ## Versions
 
-Every release is a git tag (`v1`, `v1.1`, ...) and a copy in `versions/`. See `PROGRESS.md` for what changed and what is next.
+Every release is saved as a copy in `versions/` (V1, V1.1, ...) and as a commit. See `PROGRESS.md` for what changed and what is next.
