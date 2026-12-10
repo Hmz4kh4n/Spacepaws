@@ -22,3 +22,12 @@
 - Full wishlist saved in `DESIGN.md` (story mode, anti squad, weapons, abilities, outfits, grooming, 30 locations).
 - GitHub Pages (live link) paused by Hamza, to do later.
 - Plan: build in small slices, one version at a time.
+
+## V1.1 (10 Dec 2026)
+- New side-view scrolling map (Hangar Deck, 1400 px wide) with platforms and pits
+- Jump, drop-through, grab, throw, slam. Falling in a pit kills Anti-men and costs the mouse 25% XP
+- Only the Mouse is unlocked (nerfed). Other animals show as locked. You can name your fighter
+- Enemy: fast goo Anti-man. Fights 1 to 10 scale up (more enemies, tougher goo). Progress saved in the browser
+- Chapter 1, Level 1 only. No boss, weapons, abilities, outfits or grooming yet
+- The V1 two-player mode is parked until later
+- Next: weapons drops, special abilities, Anti-girls and Anti-rocks, boss
