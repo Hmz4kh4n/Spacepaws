@@ -17,3 +17,8 @@
 ## Rules for new builds
 - Bump the version number in the title, badge, file name and docs
 - Copy each release into `versions/` and commit it
+
+## 10 Dec 2026: vision captured
+- Full wishlist saved in `DESIGN.md` (story mode, anti squad, weapons, abilities, outfits, grooming, 30 locations).
+- GitHub Pages (live link) paused by Hamza, to do later.
+- Plan: build in small slices, one version at a time.
