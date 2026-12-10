@@ -1,32 +1,11 @@
 # Space Paws
 
-Pixel-art animal brawler set in space. Ten cute animals, five arenas, punch / kick / jump / headbutt, and ears that slap faces.
+Current version: **V2.0** (fresh rebuild from Hamza's story)
 
-**Current version: V1.3** (Chaos pass: chunky characters, weapon drops, explosions)
+Goofy animals vs the neon Anti-world. Cut-paper look, weapon drops, special abilities, five levels and a boss that is the Anti version of your own animal.
 
-## Play
+Play: open `index.html` in a browser.
 
-Open `index.html` in a browser. Once GitHub Pages is on, the live link is in the repo's About box.
+Controls: A / D move, W jump, S drop through platforms, F punch (or use weapon), G kick, H headbutt, R grab (again to throw, F to slam), Q ability when the bar is full. Phones use the on-screen buttons.
 
-## Controls
-
-| | Move | Jump | Punch | Kick | Headbutt |
-|---|---|---|---|---|---|
-| P1 | A / D | W | F | G | H |
-| P2 | arrow keys | up arrow | K | L | ; |
-
-Phones: on-screen touch buttons. `P` or `Esc` pauses.
-
-V1.3 controls: A / D move, W jump, S drop through a platform, F punch, G kick, H headbutt, R grab. Walk over a weapon drop to pick it up, then punch (F) to use it. While carrying: R throws, F slams down.
-
-## Fighters
-
-Doggo, Mr Whisk, Bunz, Ribbit, Bamboo, Waddles, Oinker, Quackers, Foxy, Nuts.
-
-## Arenas
-
-Spaceship, Lava Planet, Exoplanet (low gravity), Retro Planet, Modern Planet.
-
-## Versions
-
-Every release is saved as a copy in `versions/` (V1, V1.1, V1.2, V1.3, ...) and as a commit. See `PROGRESS.md` for what changed and what is next.
+Old builds (V1 to V1.3) are kept in `versions/`. Source for V2 is in `src/` (`python3 src/build.py` assembles it).

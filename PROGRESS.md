@@ -1,3 +1,13 @@
+## V2.0 (10 Dec 2026): fresh start from the story
+Hamza asked to strip everything and rebuild around his story. New look: cut-paper world for the normal side, glowing neon for the Anti-world. Characters get a white sticker outline, Anti things glow.
+- Playable now: Mouse (nerfed), Dog, Hen. Fox unlocks after the Level 1 boss.
+- Abilities with a charge bar: Mouse tail whip, Dog throw away, Hen egg blast, Fox bite. Ability power grows each use.
+- Enemies: Anti-men (goo), Anti-girls (magma, kick), Anti-rocks (curl and roll), boss = Anti version of your animal (teleports, throws rocks, minions stay on the field).
+- Weapons: rock, pan (also bats thrown things back), feather, slime ball, bazooka, pillow.
+- Story: 5 levels in Chapter 1 (5 locations), 10 fights then the boss, clue piece per boss (10 total planned).
+- Name your fighter. Progress saved in the browser.
+- Not built yet: outfits, grooming, more animals, Chapter 2 (clues 6 to 10), PvP, music, 25 more locations.
+
 # Progress log
 
 ## V1 (10 Dec 2026)
